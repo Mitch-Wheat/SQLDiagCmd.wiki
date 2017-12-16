@@ -5,7 +5,7 @@ It will run a specified TSQL diagnostic script file and save the results to Exce
 
 ## How to Use
 
-Download the diagnostic script that targets your version of SQL Server from [DMV Queries] (https://www.sqlskills.com/blogs/glenn/category/dmv-queries/)
+Download the diagnostic script that targets your version of SQL Server from (DMV Queries)[https://www.sqlskills.com/blogs/glenn/category/dmv-queries/]
  and download `SQLDiagCmd.exe` (or build from this solution)
 
 Assuming they are in the same directory: 
