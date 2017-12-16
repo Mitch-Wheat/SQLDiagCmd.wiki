@@ -1,4 +1,4 @@
-SQLDiagCmd is a no install required, standalone executable command-line runner for Glenn Berry's SQL Server diagnostic scripts. 
+SQLDiagCmd is a no install required, standalone executable command-line runner for Glenn Berry's SQL Server diagnostic scripts. You can simply copy the single SQLDiagCmd.exe executable to a thumbdrive along with the DMV scripts you want to run, and a batch file to contain the run options (listed below).
 
 ### The motivation for writing this standalone runner? 
 
