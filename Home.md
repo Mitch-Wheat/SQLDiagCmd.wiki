@@ -1,6 +1,6 @@
 SQLDiagCmd is a no install required, standalone executable command-line runner for Glenn Berry's SQL Server diagnostic scripts. 
 
-## The motivation for writing this standalone runner? 
+### The motivation for writing this standalone runner? 
 
 Glenn provides Excel template files for copying the results of his excellent query scripts but I found I was spending more time copying, pasting and formatting results than I was running them! So I decided to automate this process.
 
