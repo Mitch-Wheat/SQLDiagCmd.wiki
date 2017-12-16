@@ -5,10 +5,10 @@ It will run a specified TSQL diagnostic script file and save the results to Exce
 
 ## How to Use
 
-Download the diagnostic script that targets your version of SQL Server from (DMV Queries)[https://www.sqlskills.com/blogs/glenn/category/dmv-queries/]
- and download `SQLDiagCmd.exe` (or build from this solution)
+Download the diagnostic script that targets your version of SQL Server from https://www.sqlskills.com/blogs/glenn/category/dmv-queries/]
+ and download the `SQLDiagCmd.exe` runner (or build from this solution).
 
-Assuming they are in the same directory: 
+Assuming SQLDiagCmd.exe and the DMV script are in the same directory: 
 
     SQLDiagCmd.exe -E -S servername -i ".\SQL Server 2016 Diagnostic Information Queries.sql" -o  c:\temp -d "DB1;DB2" -A
 
