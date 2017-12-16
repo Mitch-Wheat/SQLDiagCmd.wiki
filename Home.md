@@ -30,4 +30,4 @@ The command options are:
     --help                     Display this help screen
  
 
-This project uses [EPPlus](http://epplus.codeplex.com/) and the [Command Line Parser Library](http://commandline.codeplex.com/). 
+This project uses [EPPlus](https://github.com/JanKallman/EPPlus) and the [Command Line Parser Library](http://commandline.codeplex.com/). 
