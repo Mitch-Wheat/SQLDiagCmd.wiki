@@ -10,7 +10,7 @@ SQLDiagCmd will run a specified TSQL diagnostic script file and save the results
 ## How to Use
 
 Download the diagnostic script that targets your version of SQL Server from https://www.sqlskills.com/blogs/glenn/category/dmv-queries/
- and download the `SQLDiagCmd.exe` runner from [here](https://github.com/Mitch-Wheat/SQLDiagCmd/releases), or clone and build from this solution.
+ and download the `SQLDiagCmd.exe` runner from [here](https://github.com/Mitch-Wheat/SQLDiagCmd/releases), or clone this repo and build the solution.
 
 Assuming `SQLDiagCmd.exe` and the Diagnostic script are in the same directory, this command will execute the script: 
 
