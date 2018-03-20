@@ -1,6 +1,6 @@
 SQLDiagCmd is a no install required, standalone executable command-line runner for Glenn Berry's SQL Server diagnostic scripts. You can simply copy the single SQLDiagCmd.exe executable to a thumbdrive along with the DMV scripts you want to run, and a batch file to contain the run options (listed below).
 
-### The motivation for writing this standalone runner? 
+## The motivation for writing this standalone runner? 
 
 Glenn provides Excel template files for copying the results of his excellent query scripts but I found I was spending more time copying, pasting and formatting results than I was running them! So I decided to automate this process.
 
@@ -12,7 +12,7 @@ SQLDiagCmd will run a specified TSQL diagnostic script file and save the results
 Download the diagnostic script that targets your version of SQL Server from https://www.sqlskills.com/blogs/glenn/category/dmv-queries/
  and download the `SQLDiagCmd.exe` runner from [here](https://github.com/Mitch-Wheat/SQLDiagCmd/releases), or clone and build from this solution.
 
-Assuming SQLDiagCmd.exe and the DMV script are in the same directory: 
+Assuming `SQLDiagCmd.exe` and the Diagnostic script are in the same directory, this command will execute the script: 
 
     SQLDiagCmd.exe -E -S servername -i ".\SQL Server 2016 Diagnostic Information Queries.sql" -o  c:\temp -d "DB1;DB2" -A
 
